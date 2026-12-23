@@ -10,6 +10,14 @@
 - `data/` — локальна база даних H2 (`simdb.mv.db`)
 - `test_file_excel.xlsx` — тестовий файл для перевірки імпорту з Excel
 
+## Скріншоти
+
+Головний екран веб-інтерфейсу:
+![Веб-інтерфейс](sim-cards_app/Screenshots/UI.png)
+
+Документація API (Swagger):
+![Swagger UI](sim-cards_app/Screenshots/swagger_ui.png)
+
 ## Як запустити
 1. Завантажте репозиторій (Code -> Download ZIP) і розпакуйте в окрему папку.
 2. Завантажте архів `jdk-17.7z` із розділу Releases: https://github.com/twixu819/sim-cards_app/releases
