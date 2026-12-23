@@ -13,10 +13,10 @@
 ## Скріншоти
 
 Головний екран веб-інтерфейсу:
-![Веб-інтерфейс](sim-cards_app/Screenshots/UI.png)
+![Веб-інтерфейс](Screenshots/UI.png)
 
 Документація API (Swagger):
-![Swagger UI](sim-cards_app/Screenshots/swagger_ui.png)
+![Swagger UI](Screenshots/swagger_ui.png)
 
 ## Як запустити
 1. Завантажте репозиторій (Code -> Download ZIP) і розпакуйте в окрему папку.
