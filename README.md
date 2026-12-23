@@ -21,7 +21,7 @@
 ## Посилання після запуску
 - Сайт з інтерфейсом: http://localhost:8090/api/v1/
 - Swagger: http://localhost:8090/api/v1/swagger-ui/index.html
-- H2 Console: http://localhost:8090/api/v1/h2-console (JDBC URL: `jdbc:h2:file:./data/simdb`, User: `SA`)
+- H2 Console: http://localhost:8090/api/v1/h2-console (JDBC URL: `jdbc:h2:file:./data/simdb`, User: `sa`, Password: `залишається порожнім`)
 
 ## Вихідний код
 Код бекенду та інструкція для запуску в IDE: https://github.com/twixu819/sim_backend
