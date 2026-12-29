@@ -41,9 +41,21 @@ Caused by: java.lang.AssertionError
 	at org.h2.mvstore.FileStore.executeFileStoreOperation(FileStore.java:1893)
 	at org.h2.mvstore.MVStore.executeFilestoreOperation(MVStore.java:922)
 	... 13 more
-2026-12-22 09:58:43.608603+02:00 database: flush
-org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]" [50000-232]
+2026-12-23 13:10:02.149071+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "SELECT * FROM DBO.CARD_HISTORY DBO[*].TARIFF_HISTORY"
+Syntax error in SQL statement "SELECT * FROM DBO.CARD_HISTORY DBO[*].TARIFF_HISTORY"; SQL statement:
+SELECT * FROM DBO.CARD_HISTORY DBO.TARIFF_HISTORY [42000-232]
+2026-12-28 13:01:26.432016+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "INSERT INTO dbo.tariff (tariff_id, [*]...) VALUES (1, ...)"; ожидалось "identifier"
+Syntax error in SQL statement "INSERT INTO dbo.tariff (tariff_id, [*]...) VALUES (1, ...)"; expected "identifier"; SQL statement:
+INSERT INTO dbo.tariff (tariff_id, ...) VALUES (1, ...) [42001-232]
+2026-12-28 14:34:06.709805+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "SELECT * FROM DICTIONARY.OPERATOR DICTIONARY[*].OPERATOR"
+Syntax error in SQL statement "SELECT * FROM DICTIONARY.OPERATOR DICTIONARY[*].OPERATOR"; SQL statement:
+SELECT * FROM DICTIONARY.OPERATOR DICTIONARY.OPERATOR [42000-232]
+2026-12-29 09:24:13.843980+02:00 database: flush
+org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]" [50000-232]
 	at org.h2.message.DbException.get(DbException.java:212)
 	at org.h2.message.DbException.convert(DbException.java:407)
 	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
@@ -104,28 +116,21 @@ General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCards
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
 	at ua.pl.poe.sim.SimBackendApplication.main(SimBackendApplication.java:10)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
-	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
-	at org.springframework.boot.loader.launch.WarLauncher.main(WarLauncher.java:53)
-Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]" [50000-232]
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]" [50000-232]
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
-	... 67 more
-Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]
+	... 60 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]
 	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
 	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
 	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
 	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
 	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
-	... 61 more
-2026-12-22 09:58:46.439117+02:00 database: flush
-org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]" [50000-232]
+	... 54 more
+2026-12-29 09:24:16.641169+02:00 database: flush
+org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]" [50000-232]
 	at org.h2.message.DbException.get(DbException.java:212)
 	at org.h2.message.DbException.convert(DbException.java:407)
 	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
@@ -190,22 +195,15 @@ General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCards
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
 	at ua.pl.poe.sim.SimBackendApplication.main(SimBackendApplication.java:10)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
-	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
-	at org.springframework.boot.loader.launch.WarLauncher.main(WarLauncher.java:53)
-Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]" [50000-232]
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]" [50000-232]
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
-	... 71 more
-Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/SimCardsApp/data/simdb.mv.db [2.3.232/7]
+	... 64 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dit_practice/Downloads/sim_backend/data/simdb.mv.db [2.3.232/7]
 	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
 	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
 	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
 	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
 	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
-	... 65 more
+	... 58 more
